@@ -1,0 +1,133 @@
+{
+  "source": "https://match.uefa.com/v5/matches?competitionId=1&fromDate=2026-12-08&toDate=2026-12-08&order=ASC&offset=0&limit=60",
+  "fetchedAt": "2026-12-08T01:52:12Z",
+  "date": "2026-12-08",
+  "matches": [
+    {
+      "uefaMatchId": "2049649",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "70691",
+        "name": "Villarreal"
+      },
+      "away": {
+        "id": "2609356",
+        "name": "Sabah"
+      }
+    },
+    {
+      "uefaMatchId": "2049651",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52319",
+        "name": "Viking"
+      },
+      "away": {
+        "id": "52749",
+        "name": "Feyenoord"
+      }
+    },
+    {
+      "uefaMatchId": "2049643",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "50037",
+        "name": "Bayern München"
+      },
+      "away": {
+        "id": "52498",
+        "name": "Slavia Praha"
+      }
+    },
+    {
+      "uefaMatchId": "2049644",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "50080",
+        "name": "Barcelona"
+      },
+      "away": {
+        "id": "52919",
+        "name": "Man City"
+      }
+    },
+    {
+      "uefaMatchId": "2049645",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "50137",
+        "name": "Roma"
+      },
+      "away": {
+        "id": "50149",
+        "name": "Sporting CP"
+      }
+    },
+    {
+      "uefaMatchId": "2049646",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52683",
+        "name": "Aston Villa"
+      },
+      "away": {
+        "id": "52747",
+        "name": "Paris"
+      }
+    },
+    {
+      "uefaMatchId": "2049647",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52682",
+        "name": "Man Utd"
+      },
+      "away": {
+        "id": "2603790",
+        "name": "Leipzig"
+      }
+    },
+    {
+      "uefaMatchId": "2049648",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "50136",
+        "name": "Napoli"
+      },
+      "away": {
+        "id": "50043",
+        "name": "Club Brugge"
+      }
+    },
+    {
+      "uefaMatchId": "2049650",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "50129",
+        "name": "AEK Athens"
+      },
+      "away": {
+        "id": "50067",
+        "name": "Galatasaray"
+      }
+    }
+  ]
+}

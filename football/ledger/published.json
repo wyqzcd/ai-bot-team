@@ -1,6 +1,6 @@
 {
-  "publishedAt": "2026-12-08T01:52:17Z",
-  "report": "../reports/2026-12-08.html",
+  "publishedAt": "2026-12-09T00:56:06Z",
+  "report": "../reports/2026-12-09.html",
   "backtest-v3": {
     "entries": 25114,
     "lastHash": "15c685f1b7b27381"
@@ -26,8 +26,8 @@
     "lastHash": "8c29a740ceec501c"
   },
   "ucl-candidate-v2": {
-    "entries": 6,
-    "lastHash": "28a5405d890ed9a4"
+    "entries": 18,
+    "lastHash": "6a998d7c70cc3beb"
   },
   "uel-candidate": {
     "entries": 10,

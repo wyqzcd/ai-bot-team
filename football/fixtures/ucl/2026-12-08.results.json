@@ -1,0 +1,168 @@
+{
+  "source": "https://match.uefa.com/v5/matches?competitionId=1&fromDate=2026-12-08&toDate=2026-12-08&order=ASC&offset=0&limit=60",
+  "fetchedAt": "2026-12-09T00:55:58Z",
+  "matches": [
+    {
+      "uefaMatchId": "2049649",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T19:40:45.759Z",
+      "score": {
+        "away": 2,
+        "home": 4
+      },
+      "home": {
+        "id": "70691",
+        "name": "Villarreal"
+      },
+      "away": {
+        "id": "2609356",
+        "name": "Sabah"
+      }
+    },
+    {
+      "uefaMatchId": "2049651",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T19:39:18.753Z",
+      "score": {
+        "away": 2,
+        "home": 3
+      },
+      "home": {
+        "id": "52319",
+        "name": "Viking"
+      },
+      "away": {
+        "id": "52749",
+        "name": "Feyenoord"
+      }
+    },
+    {
+      "uefaMatchId": "2049643",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T21:51:30.640Z",
+      "score": {
+        "away": 5,
+        "home": 3
+      },
+      "home": {
+        "id": "50037",
+        "name": "Bayern München"
+      },
+      "away": {
+        "id": "52498",
+        "name": "Slavia Praha"
+      }
+    },
+    {
+      "uefaMatchId": "2049644",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T21:50:40.638Z",
+      "score": {
+        "away": 1,
+        "home": 2
+      },
+      "home": {
+        "id": "50080",
+        "name": "Barcelona"
+      },
+      "away": {
+        "id": "52919",
+        "name": "Man City"
+      }
+    },
+    {
+      "uefaMatchId": "2049645",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T21:54:05.347Z",
+      "score": {
+        "away": 0,
+        "home": 0
+      },
+      "home": {
+        "id": "50137",
+        "name": "Roma"
+      },
+      "away": {
+        "id": "50149",
+        "name": "Sporting CP"
+      }
+    },
+    {
+      "uefaMatchId": "2049646",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T21:51:12.351Z",
+      "score": {
+        "away": 1,
+        "home": 1
+      },
+      "home": {
+        "id": "52683",
+        "name": "Aston Villa"
+      },
+      "away": {
+        "id": "52747",
+        "name": "Paris"
+      }
+    },
+    {
+      "uefaMatchId": "2049647",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T21:51:06.022Z",
+      "score": {
+        "away": 1,
+        "home": 1
+      },
+      "home": {
+        "id": "52682",
+        "name": "Man Utd"
+      },
+      "away": {
+        "id": "2603790",
+        "name": "Leipzig"
+      }
+    },
+    {
+      "uefaMatchId": "2049648",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T21:53:01.545Z",
+      "score": {
+        "away": 1,
+        "home": 2
+      },
+      "home": {
+        "id": "50136",
+        "name": "Napoli"
+      },
+      "away": {
+        "id": "50043",
+        "name": "Club Brugge"
+      }
+    },
+    {
+      "uefaMatchId": "2049650",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "fullTimeAt": "2026-12-08T22:02:38.768Z",
+      "score": {
+        "away": 3,
+        "home": 3
+      },
+      "home": {
+        "id": "50129",
+        "name": "AEK Athens"
+      },
+      "away": {
+        "id": "50067",
+        "name": "Galatasaray"
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "source": "https://match.uefa.com/v5/matches?competitionId=1&fromDate=2026-12-09&toDate=2026-12-09&order=ASC&offset=0&limit=60",
+  "fetchedAt": "2026-12-09T00:55:59Z",
+  "date": "2026-12-09",
+  "matches": [
+    {
+      "uefaMatchId": "2049655",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52265",
+        "name": "Real Betis"
+      },
+      "away": {
+        "id": "79946",
+        "name": "Como"
+      }
+    },
+    {
+      "uefaMatchId": "2049657",
+      "kickoff": "2026-12-09T17:45:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52797",
+        "name": "S. Bratislava"
+      },
+      "away": {
+        "id": "52707",
+        "name": "Shakhtar"
+      }
+    },
+    {
+      "uefaMatchId": "2049652",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "7889",
+        "name": "Liverpool"
+      },
+      "away": {
+        "id": "50064",
+        "name": "Porto"
+      }
+    },
+    {
+      "uefaMatchId": "2049653",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52280",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "50051",
+        "name": "Real Madrid"
+      }
+    },
+    {
+      "uefaMatchId": "2049654",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52758",
+        "name": "B. Dortmund"
+      },
+      "away": {
+        "id": "50138",
+        "name": "Inter"
+      }
+    },
+    {
+      "uefaMatchId": "2049656",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "50062",
+        "name": "PSV"
+      },
+      "away": {
+        "id": "50124",
+        "name": "Atleti"
+      }
+    },
+    {
+      "uefaMatchId": "2049658",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "50107",
+        "name": "Stuttgart"
+      },
+      "away": {
+        "id": "75797",
+        "name": "Lille"
+      }
+    },
+    {
+      "uefaMatchId": "2049659",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "63405",
+        "name": "LASK"
+      },
+      "away": {
+        "id": "52692",
+        "name": "Fenerbahçe"
+      }
+    },
+    {
+      "uefaMatchId": "2049660",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "UPCOMING",
+      "phase": "League Phase",
+      "home": {
+        "id": "52277",
+        "name": "Lens"
+      },
+      "away": {
+        "id": "59333",
+        "name": "Bodø/Glimt"
+      }
+    }
+  ]
+}

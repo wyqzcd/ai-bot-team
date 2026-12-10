@@ -1,6 +1,6 @@
 {
-  "publishedAt": "2026-12-09T00:56:06Z",
-  "report": "../reports/2026-12-09.html",
+  "publishedAt": "2026-12-10T02:55:15Z",
+  "report": "../reports/2026-12-10.html",
   "backtest-v3": {
     "entries": 25114,
     "lastHash": "15c685f1b7b27381"
@@ -26,12 +26,12 @@
     "lastHash": "8c29a740ceec501c"
   },
   "ucl-candidate-v2": {
-    "entries": 18,
-    "lastHash": "6a998d7c70cc3beb"
+    "entries": 24,
+    "lastHash": "92f195c510cfdfa0"
   },
   "uel-candidate": {
-    "entries": 10,
-    "lastHash": "ac115a06ad2bab28"
+    "entries": 16,
+    "lastHash": "1981a5b125d8aec2"
   },
   "registry": {
     "R-001": {
